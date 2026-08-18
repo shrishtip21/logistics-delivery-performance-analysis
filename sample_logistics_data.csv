@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Shipping_Mode,Customer_Segment,Product_Category,Sales,Quantity,Shipping_Days,Delivery_Status
+1001,2018-01-05,Standard Class,Consumer,Clothing,120.50,2,4,Delivered
+1002,2018-01-07,Second Class,Corporate,Sports,250.00,3,3,Delivered
+1003,2018-01-10,First Class,Consumer,Electronics,480.75,1,2,Delivered
+1004,2018-01-12,Standard Class,Home Office,Clothing,,4,6,Delayed
+1005,2018-01-15,Standard Class,Consumer,Sports,180.00,2,5,Delivered
+1006,2018-01-18,Second Class,Corporate,Electronics,320.00,2,4,Delivered
+1007,2018-01-20,Standard Class,Consumer,Clothing,95.00,1,7,Delayed
+1008,2018-01-22,First Class,Home Office,Electronics,610.00,1,2,Delivered
+1009,2018-01-25,Second Class,Consumer,Sports,210.00,2,3,Delivered
+1010,2018-01-28,Standard Class,Corporate,Clothing,150.00,2,5,Delivered
