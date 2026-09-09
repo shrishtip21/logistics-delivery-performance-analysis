@@ -1,8 +1,16 @@
-# Week 2 – Logistics Data Preprocessing
-Student: Shrishti Pandey
-Internship: Data Analytics Internship
-Organization: Yuva Intern
+# Week 3: Advanced Data Analysis and Visualization in Logistics
 
-This project demonstrates data collection simulation, missing-value handling,
-duplicate removal, IQR-based outlier flagging and Min-Max normalization.
-The reference dataset is DataCo SMART SUPPLY CHAIN FOR BIG DATA ANALYSIS.
+**Intern:** Shrishti Pandey  
+**Internship:** Yuva Intern – Data Analytics  
+**Project:** Logistics Delivery Performance Analysis
+
+## Files
+- `logistics_data.csv` – hypothetical dataset
+- `logistics_analysis.py` – Python analysis script
+- `outputs/` – generated visualizations
+- `Week_3_Logistics_Analysis_Report.docx` – submission report
+
+## Tools
+Python, Pandas, Matplotlib.
+
+**Note:** The dataset is hypothetical and created for the Week 3 internship task.
